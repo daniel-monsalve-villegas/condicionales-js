@@ -44,11 +44,15 @@
       <h2>Ejercicio 1:</h2>
       <form action="" id="formulario">
         <label for="producto">Producto: </label>
-        <input type="text" id="producto" name="producto">
+        <input type="text" id="producto" name="producto" required>
         <br>
 
         <label for="cantidad">Cantidad: </label>
-        <input type="number" id="cantidad" name="cantidad">
+        <input type="number" id="cantidad" name="cantidad" required>
+        <br>
+
+        <label for="precio">Precio: </label>
+        <input type="number" id="precio" name="precio" required>
         <br>
 
         <label for="subtotal">Subtotal: </label>
@@ -67,9 +71,6 @@
         <input type="text" id="total" name="total" readonly>
         <br>
 
-        <label for="precio">Precio: </label>
-        <input type="number" id="precio" name="precio">
-        <br>
 
         <button type="button" onclick="calcular()">Calcular</button>
         <button type="reset">Cancelar</button>
